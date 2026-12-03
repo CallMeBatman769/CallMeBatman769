@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1117,100:1f2937&height=220&section=header&text=CallMeBatman769&fontColor=e5e7eb&fontSize=58&fontAlignY=38&desc=%F0%9F%A6%87%20I%20am%20the%20night.%20I%20ship%20in%20the%20dark.&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="header"/>
 
 <a href="https://github.com/CallMeBatman769">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F5C518&background=00000000&center=true&vCenter=true&width=640&lines=Student+%7C+Developer+%7C+Night+Owl;Building+things+that+work+in+the+dark;Embedded+%26+Electronics+curious;Currently+learning+something+new+every+day" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F5C518&background=00000000&center=true&vCenter=true&width=640&lines=Student+%7C+Developer;Passionate+about+AI+%26+Machine+Learning;Open+to+internships+and+collaborations" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -16,19 +16,47 @@
 
 ---
 
-## 🦇 &nbsp;The Signal
+## 🦇 &nbsp;About Me
 
-```text
-> whoami
-CallMeBatman769
+Hi, I'm a student and developer with a strong interest in **artificial intelligence**, **systems programming** and **cybersecurity research**. I like understanding how things work under the hood and building tools that solve real problems. I'm always looking for new projects, teams and challenges to grow with.
 
-> status
-🔭 Currently working on  : <your current project>
-🌱 Currently learning    : <your current topic>
-👯 Open to collaborate   : yes, on cool projects
-💬 Ask me about          : <your favourite topics>
-⚡ Fun fact              : I don't sleep. I compile.
-```
+- 🎓 Currently doing my Abitur
+- 🔭 Currently working on: a local neural network and other projects
+- 🌱 Currently learning: Neural Networks
+- 👯 Open to: internships, working student roles, collaborations and open source projects
+
+---
+
+## 🧠 &nbsp;Interests
+
+<div align="center">
+
+| 🤖 **Artificial Intelligence** | 🛡️ **Cybersecurity Research** | ⚙️ **Systems Programming** |
+|:---:|:---:|:---:|
+| Local AI models, neural networks and automation | Windows internals, reverse engineering and malware analysis | Low-level development in C++, C# and Python |
+
+</div>
+
+---
+
+## 🚀 &nbsp;Featured Projects
+
+<div align="center">
+
+| Project | Description | Stack |
+|---|---|---|
+| [**PocketAI**](https://github.com/CallMeBatman769/PocketAI) | Tool to make local AI models accessible via Telegram | `Python` |
+| [**EventViewer**](https://github.com/CallMeBatman769/EventViewer) | Event-driven, semi-automated AI trader | `Python` |
+| [**ArgosPass**](https://github.com/CallMeBatman769/ArgosPass) | A simple CLI password manager | `Python` |
+| [**ArgosInput**](https://github.com/CallMeBatman769/ArgosInput) | Proof-of-concept identifying users by unique mouse-movement patterns | `Python` |
+| [**LEX-Language**](https://github.com/CallMeBatman769/LEX-Language) | A simple, lightweight interpreted programming language | `C++` |
+| [**WindowsNUI**](https://github.com/CallMeBatman769/WindowsNUI) | Windows internals research into process tampering mechanisms | `C#` |
+
+</div>
+
+<div align="center">
+<sub>More security-research and systems projects on my <a href="https://github.com/CallMeBatman769?tab=repositories">GitHub</a>.</sub>
+</div>
 
 ---
 
