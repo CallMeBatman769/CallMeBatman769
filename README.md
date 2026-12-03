@@ -42,36 +42,10 @@ CallMeBatman769
     </td>
     <td>
       <h3>Rheinmetall Electronics GmbH</h3>
-      <b>📍 Bremen, Germany</b><br/>
-      <b>🗓️ &lt;MM/YYYY – MM/YYYY&gt;</b><br/>
-      <b>🧑‍💻 &lt;Your role, e.g. Intern – Software / Electronics&gt;</b>
-      <br/><br/>
-      <ul>
-        <li>&lt;What you worked on #1&gt;</li>
-        <li>&lt;What you worked on #2&gt;</li>
-        <li>&lt;What you learned&gt;</li>
-      </ul>
       <img src="https://img.shields.io/badge/Internship-Rheinmetall%20Electronics-f5c518?style=for-the-badge&labelColor=000000"/>
     </td>
   </tr>
 </table>
-
----
-
-## ⚙️ &nbsp;Arsenal
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=f5c518)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=f5c518)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=f5c518)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=f5c518)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=f5c518)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=f5c518)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=f5c518)
-![VS Code](https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=f5c518)
-
-</div>
 
 ---
 
